@@ -1,0 +1,108 @@
+/* CSS */
+:root{
+  --bg1: #1f4037;
+  --bg2: #99f2c8;
+  --card-bg: rgba(255,255,255,0.95);
+  --accent: #0b7a75;
+  --radius: 16px;
+  --glass: rgba(255,255,255,0.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+body{
+  background: linear-gradient(135deg,var(--bg1) 0%, var(--bg2) 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+
+/* wrapper for layout */
+.wrapper{
+  width:100%;
+  max-width:920px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  border-radius:20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+
+/* nav */
+.top-nav{
+  display:flex;
+  gap:8px;
+  padding:12px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  align-items:center;
+}
+.nav-btn{
+  padding:8px 12px;
+  border-radius:10px;
+  border: none;
+  background:transparent;
+  color: #fff;
+  cursor:pointer;
+  font-weight:600;
+}
+.nav-btn:hover{transform:translateY(-2px);}
+
+/* main area */
+main{padding:36px; min-height:340px; display:flex; align-items:center; justify-content:center;}
+
+/* page (only one visible at a time) */
+.page{display:none; width:100%;}
+.page.active{display:flex; align-items:center; justify-content:center;}
+
+/* card */
+.card{
+  width:100%;
+  max-width:680px;
+  background:var(--card-bg);
+  padding:30px;
+  border-radius:var(--radius);
+  box-shadow: 0 6px 22px rgba(0,0,0,0.25);
+  text-align:center;
+  backdrop-filter: blur(6px);
+}
+.rtl { direction: rtl; text-align: right; }
+
+/* text */
+.brand{margin:0;font-size:28px;letter-spacing:1px;color:var(--accent)}
+.lead{font-size:20px;margin:12px 0 8px;color:#0b3f3c}
+.note{font-size:14px;margin:8px 0;color:#2b6b66}
+
+/* Arabic styling */
+.lead-ar{font-size:20px;margin:8px 0;color:#7a2b2b;font-weight:700}
+.note-ar{font-size:14px;margin:8px 0;color:#4c2b2b}
+
+/* buttons */
+.action{
+  margin-top:14px;
+  padding:10px 16px;
+  border-radius:12px;
+  border: none;
+  cursor:pointer;
+  font-weight:700;
+  background: linear-gradient(90deg,#0fb8ad,#1fc8db);
+  color:#fff;
+  box-shadow: 0 6px 18px rgba(15,184,173,0.24);
+}
+
+/* footer */
+.footer{
+  padding:12px 18px;
+  text-align:center;
+  background: linear-gradient(90deg, rgba(0,0,0,0.02), rgba(255,255,255,0.01));
+  color: rgba(255,255,255,0.8);
+  font-size:13px;
+}
+
+/* responsive */
+@media (max-width:520px){
+  .card{padding:20px}
+  .brand{font-size:20px}
+  .lead, .lead-ar{font-size:18px}
+}
